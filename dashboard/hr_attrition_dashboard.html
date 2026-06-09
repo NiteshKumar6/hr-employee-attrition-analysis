@@ -1,0 +1,101 @@
+<!doctype html>
+    <html lang="en">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>HR Employee Attrition Analysis</title>
+      <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f6f8fb; color: #172033; }
+        header { background: #16324f; color: #fff; padding: 28px 36px; }
+        h1 { margin: 0; font-size: 26px; }
+        h2 { color: #16324f; border-bottom: 2px solid #d8e2ef; padding-bottom: 6px; }
+        main { padding: 28px 36px; max-width: 1120px; margin: auto; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; }
+        .card { background: #fff; border: 1px solid #dbe3ee; border-radius: 8px; padding: 16px; box-shadow: 0 1px 2px rgba(20,30,45,.06); }
+        .kpi { font-size: 24px; font-weight: 700; color: #1b5e7a; margin-top: 6px; }
+        table { width: 100%; border-collapse: collapse; background: #fff; margin: 12px 0 22px; }
+        th, td { border: 1px solid #dbe3ee; padding: 9px 10px; text-align: left; font-size: 13px; }
+        th { background: #eaf1f8; color: #16324f; }
+        .barrow { display: grid; grid-template-columns: 170px 1fr 90px; gap: 10px; align-items: center; margin: 8px 0; }
+        .barwrap { background: #e5edf6; height: 16px; border-radius: 10px; overflow: hidden; }
+        .bar { height: 16px; background: #2d7a9a; }
+        .note { color: #4a5d73; }
+      </style>
+    </head>
+    <body>
+      <header><h1>HR Employee Attrition Analysis</h1><p>Portfolio dashboard generated from project data</p></header>
+      <main>
+    <section class="grid">
+      <div class="card"><div>Employees</div><div class="kpi">650</div></div>
+      <div class="card"><div>Attrition Rate</div><div class="kpi">30.5%</div></div>
+      <div class="card"><div>Avg Income</div><div class="kpi">$55,238</div></div>
+      <div class="card"><div>Avg Tenure</div><div class="kpi">3.6 yrs</div></div>
+    </section>
+    <h2>Attrition Rate by Department</h2><div class="barrow"><div>Technology</div><div class="barwrap"><div class="bar" style="width:100.0%"></div></div><div>38.9%</div></div>
+<div class="barrow"><div>Operations</div><div class="barwrap"><div class="bar" style="width:85.6%"></div></div><div>33.3%</div></div>
+<div class="barrow"><div>Sales</div><div class="barwrap"><div class="bar" style="width:77.6%"></div></div><div>30.2%</div></div>
+<div class="barrow"><div>Customer Support</div><div class="barwrap"><div class="bar" style="width:72.5%"></div></div><div>28.2%</div></div>
+<div class="barrow"><div>Finance</div><div class="barwrap"><div class="bar" style="width:70.2%"></div></div><div>27.3%</div></div>
+<div class="barrow"><div>HR</div><div class="barwrap"><div class="bar" style="width:67.4%"></div></div><div>26.2%</div></div>
+    <h2>Overtime Impact</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>overtime</th>
+      <th>attrition_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>No</td>
+      <td>23.8</td>
+    </tr>
+    <tr>
+      <td>Yes</td>
+      <td>47.5</td>
+    </tr>
+  </tbody>
+</table>
+    <h2>Department Summary</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>department</th>
+      <th>attrition_rate</th>
+      <th>employees</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Technology</td>
+      <td>38.9</td>
+      <td>95</td>
+    </tr>
+    <tr>
+      <td>Operations</td>
+      <td>33.3</td>
+      <td>108</td>
+    </tr>
+    <tr>
+      <td>Sales</td>
+      <td>30.2</td>
+      <td>106</td>
+    </tr>
+    <tr>
+      <td>Customer Support</td>
+      <td>28.2</td>
+      <td>117</td>
+    </tr>
+    <tr>
+      <td>Finance</td>
+      <td>27.3</td>
+      <td>121</td>
+    </tr>
+    <tr>
+      <td>HR</td>
+      <td>26.2</td>
+      <td>103</td>
+    </tr>
+  </tbody>
+</table>
+    </main>
+    </body>
+    </html>
